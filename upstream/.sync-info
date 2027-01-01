@@ -1,5 +1,5 @@
-commit=2e938ef0e3d030ceee7036a4cec8ee44d859d959
-timestamp=2026-12-06T09:47:27Z
+commit=fc3cce2c6da547e08f1f87395b6520efc2d92c5d
+timestamp=2027-01-01T09:12:02Z
 upstream_url=https://github.com/jasonxu114514/opencode2api
 upstream_branch=main
-source_ref=v1.5.2-1-g2e938ef
+source_ref=v1.5.3
